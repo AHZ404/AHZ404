@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ahmed Hazem
 
-🎓 Computer Engineering student at Ain Shams University (4th year of 5-year program)  
+🎓 Computer Engineering student at Ain Shams University (final year of 5-year program) 
 🔍 **Software Development**  |  **Data Science**  |  **ML Engineering**  
 📍 Cairo, Egypt | [Linkedin](https://www.linkedin.com/in/ahmedhkhalil04/) | [GitHub](https://github.com/AHZ404) | [Email](mailto:ahmedhkhalil04@gmail.com)
 
